@@ -1,0 +1,46 @@
+{
+  "name": "chaselux-mcp",
+  "version": "0.1.0",
+  "description": "Minimal read-only MCP server for ChaseLux (追光API): list public models, look up live public pricing, and get Claude Code / Codex / Gemini setup info.",
+  "license": "MIT",
+  "author": "ChaseLux",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yoyo-sincerely/chaselux-mcp.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yoyo-sincerely/chaselux-mcp/issues"
+  },
+  "type": "module",
+  "bin": {
+    "chaselux-mcp": "src/server.js"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/mcp.test.mjs",
+    "test:live": "node test/live.mjs"
+  },
+  "engines": {
+    "node": ">=18.17"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "chaselux",
+    "追光API",
+    "ai-api",
+    "llm-pricing",
+    "claude-code",
+    "codex",
+    "gemini-cli"
+  ],
+  "homepage": "https://chaselux.com",
+  "publishConfig": {
+    "access": "public"
+  }
+}
